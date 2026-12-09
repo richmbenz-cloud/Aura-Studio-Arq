@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1d1b19">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Aura Studio Arq","alternateName":"Aura Studio Arquitectura","description":"Estudio de arquitectura e interiores en Lima: diseño interior, arquitectura, remodelación, espacios infantiles y asesoría personalizada.","url":"https://aurastudioarq.com/","image":"https://aurastudioarq.com/og-image.jpg","logo":"https://aurastudioarq.com/logo-aura.png","email":"contacto@aurastudioarq.com","telephone":"+51 942 896 451","areaServed":"Lima, Perú","address":{"@type":"PostalAddress","addressLocality":"Lima","addressCountry":"PE"},"sameAs":["https://www.instagram.com/aura.studioarq/"]}</script>
-<link rel="preload" as="image" href="renders/terraza-1.webp" fetchpriority="high">
+<link rel="preload" as="image" href="renders/hero.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
@@ -235,7 +235,7 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
 </head>
 <body>
 <header class="hero" id="inicio">
-  <img src="renders/terraza-1.webp" alt="Terraza con pérgola de madera — diseño de Aura Studio Arq" fetchpriority="high" style="object-position:42% center">
+  <img src="renders/hero.webp" alt="Terraza con pérgola de madera — diseño de Aura Studio Arq" fetchpriority="high" style="object-position:42% center">
   <nav class="top" id="nav">
     <a href="#inicio" class="logo"><img src="logo-aura.svg" alt="Logo Aura Studio Arquitectura" width="46" height="46">AURA&nbsp;STUDIO&nbsp;ARQ</a>
     <ul>
@@ -279,7 +279,7 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
       </div>
     </div>
     <figure class="reveal">
-      <img src="assets/12.webp" alt="Propuesta 3D de cocina — Aura Studio Arq" loading="lazy">
+      <img src="renders/cocina-isla-1-m.webp" alt="Propuesta 3D de cocina — Aura Studio Arq" loading="lazy">
       <figcaption>Propuesta 3D — Cocina abierta</figcaption>
     </figure>
   </div>
@@ -394,7 +394,7 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
 const WA=t=>"https://wa.me/51942896451?text="+encodeURIComponent(t);
 const IG="https://www.instagram.com/aura.studioarq/p/";
 const projects=[
-  {t:"Vallejo Librería Café",tag:"Comercial",imgs:[2,3],ig:"DM9ZCMmMIWc",
+  {t:"Vallejo Librería Café",tag:"Comercial",imgs:["vallejo-1","vallejo-2"],ig:"DM9ZCMmMIWc",
    tagline:"Un concepto donde la arquitectura abraza la lectura, el arte y el café.",
    d:["Luz cálida, vegetación suspendida y texturas suaves que invitan a quedarse. Cada detalle fue pensado para provocar una pausa, una conversación, una inspiración.","Cortinas teatrales, tonos cálidos y líneas limpias que invitan al pensamiento y a la conversación. Cada rincón es una pausa estética."],
    c:["Luz cálida","Vegetación suspendida","Texturas suaves"]},
@@ -414,7 +414,7 @@ const projects=[
    tagline:"Un refugio sereno en tonos crema y dorado.",
    d:["Cabecero tapizado, mueble de TV con clóset integrado y un rincón de lectura junto a la ventana.", "Detalles en dorado, cuadros en blanco y negro y textiles en capas aportan una elegancia suave, pensada para descansar."],
    c:["Mobiliario a medida", "Clóset integrado", "Rincón de lectura", "Detalles dorados"]},
-  {t:"Espacio Terracota",tag:"Comercial",imgs:[1],ig:"DNEIjf6pjdH",
+  {t:"Espacio Terracota",tag:"Comercial",imgs:["terracota-1"],ig:"DNEIjf6pjdH",
    tagline:"Diseño que respira, vibra y conecta.",
    d:["Este proyecto nace de una idea simple: crear un lugar donde el diseño no solo se vea, se sienta.","La paleta terracota le da calidez a lo moderno, las texturas naturales equilibran la geometría y la vegetación no es decoración: es parte del ambiente. Cada mesa invita a una conversación, y cada rincón a quedarse un poco más."],
    c:["Paleta terracota","Texturas naturales","Vegetación integrada"]},
@@ -454,15 +454,15 @@ const projects=[
    tagline:"Mucho almacenamiento en poco espacio.",
    d:["Cocina lineal con muebles altos en madera, horno y microondas empotrados y una zona de lavandería compacta con lavadora y secadora apiladas.", "Un diseño práctico que ordena el día a día sin renunciar al estilo."],
    c:["Cocina lineal", "Electrodomésticos empotrados", "Lavandería apilada", "Madera y blanco"]},
-  {t:"Dormitorio de Santiago",tag:"Infantil",imgs:[6],ig:"DMiOPUNsnOH",
+  {t:"Dormitorio de Santiago",tag:"Infantil",imgs:["santiago-1"],ig:"DMiOPUNsnOH",
    tagline:"Pensado para los sueños, la creatividad y el bienestar de Santiago.",
    d:["Un lugar donde podrá jugar, aprender y descansar con total armonía."],
    c:["Temática espacial personalizada","Mobiliario funcional y seguro","Estética cálida y moderna"]},
-  {t:"Sala de juegos",tag:"Infantil",imgs:[5],ig:"DMtBJ5YJuoD",
+  {t:"Sala de juegos",tag:"Infantil",imgs:["sala-juegos-1"],ig:"DMtBJ5YJuoD",
    tagline:"Ambientes que acompañan cada etapa de crecimiento.",
    d:["Una sala de juegos personalizada con elementos clave que favorecen la autonomía y estimulan la imaginación: zonas de lectura, juego libre y organización, con una paleta neutra y acentos lúdicos que no saturan, pero inspiran."],
    c:["Zonificación inteligente","Almacenamiento accesible","Espacios sensoriales"]},
-  {t:"Home office",tag:"Residencial",imgs:[7],ig:"DMT6NDkJXuP",
+  {t:"Home office",tag:"Residencial",imgs:["home-office-1"],ig:"DMT6NDkJXuP",
    tagline:"Espacios que inspiran productividad y estilo.",
    d:["Un ambiente funcional, moderno y lleno de personalidad, perfecto para trabajar, estudiar o simplemente disfrutar del espacio. Del diseño a la instalación."],
    c:["Diseño a medida","Mobiliario ergonómico","Estilo contemporáneo"]}
