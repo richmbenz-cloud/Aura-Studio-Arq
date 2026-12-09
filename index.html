@@ -103,7 +103,7 @@ nav.top ul a:hover::after{width:100%}
 .services-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:60px;flex-wrap:wrap}
 .services-head p{max-width:380px;font-size:15px;line-height:1.7;color:#a39b91}
 .svc{color:inherit;cursor:pointer;display:grid;grid-template-columns:80px 1fr 1.2fr 60px;align-items:center;gap:30px;padding:34px 0;border-top:1px solid #3a3632}
-.svc:last-child{border-bottom:1px solid #3a3632}
+.svc:last-of-type{border-bottom:1px solid #3a3632}
 .svc .n{font-size:13px;color:#9a9187;letter-spacing:.1em}
 .svc h3{font-weight:300;font-size:clamp(22px,2.4vw,34px);text-transform:uppercase;letter-spacing:.01em;transition:transform .4s}
 .svc p{font-size:14.5px;line-height:1.7;color:#b3aa9f}
@@ -111,7 +111,8 @@ nav.top ul a:hover::after{width:100%}
 @media (hover:hover){.svc:hover h3{transform:translateX(14px)}
 .svc:hover .arr{background:var(--sand);color:var(--ink);border-color:var(--sand);transform:rotate(-45deg)}}
 svg.ext{display:inline-block;vertical-align:.12em;margin-left:4px;opacity:.75}
-.svc .cta{display:none}
+.svc-cta{display:none}
+.svc-cta a{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--sand);color:var(--sand);padding:18px 20px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 .svc:active .arr{background:var(--sand);color:var(--ink);border-color:var(--sand)}
 @keyframes flash{0%,60%{box-shadow:0 0 0 2px var(--gold)}100%{box-shadow:0 0 0 0 transparent}}#f3.flash{animation:flash 1.6s ease}
 .portfolio{padding-top:clamp(90px,11vw,150px);padding-bottom:clamp(90px,11vw,150px)}
@@ -252,7 +253,7 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
   .svc{row-gap:14px}
   .svc .n{grid-row:1;grid-column:1}.svc h3{grid-row:1;grid-column:2}.svc .arr{grid-row:1;grid-column:3}
   .svc.open p{display:block;grid-row:2;grid-column:2/-1}
-  .svc.open .cta{display:inline-block;grid-row:3;grid-column:2/-1;justify-self:start;color:var(--sand);font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:6px 0;border-bottom:1px solid #6a645c}
+  .svc-cta{display:block;margin-top:30px}
   .svc.open .arr{transform:rotate(90deg);background:var(--sand);color:var(--ink);border-color:var(--sand)}
   .contact form{scroll-margin-top:84px}
   .pf-grid{columns:1}
@@ -329,11 +330,12 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
       <div><div class="eyebrow">02 — Servicios</div><h2 class="h2 reveal">Lo que hacemos</h2></div>
       <p class="reveal">Del diseño a la instalación: te ayudamos a hacer realidad tu espacio, sea un hogar, un local o una sola habitación. Elige un servicio para cotizarlo.</p>
     </div>
-    <a class="svc reveal" href="#contacto" data-svc="Diseño interior" aria-label="Cotizar Diseño interior"><span class="n">01</span><h3>Diseño interior</h3><p>Ambientes con identidad: paleta de color, mobiliario a medida, iluminación y vegetación integrados al espacio.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar →</span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Arquitectura" aria-label="Cotizar Arquitectura"><span class="n">02</span><h3>Arquitectura</h3><p>Diseño de arquitectura y diseño interior para viviendas y locales comerciales, con propuestas en 3D.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar →</span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Remodelación" aria-label="Cotizar Remodelación"><span class="n">03</span><h3>Remodelación</h3><p>Baños, cocinas, dormitorios y home office: transformamos espacios pequeños en lugares funcionales y con estilo.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar →</span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Espacios infantiles" aria-label="Cotizar Espacios infantiles"><span class="n">04</span><h3>Espacios infantiles</h3><p>Dormitorios y salas de juego personalizados que acompañan cada etapa de crecimiento.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar →</span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Asesoría personalizada" aria-label="Cotizar Asesoría personalizada"><span class="n">05</span><h3>Asesoría personalizada</h3><p>Ideas concretas para mejorar tu espacio sin grandes obras. A veces no necesitas botar paredes.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar →</span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Diseño interior" aria-label="Cotizar Diseño interior"><span class="n">01</span><h3>Diseño interior</h3><p>Ambientes con identidad: paleta de color, mobiliario a medida, iluminación y vegetación integrados al espacio.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Arquitectura" aria-label="Cotizar Arquitectura"><span class="n">02</span><h3>Arquitectura</h3><p>Diseño de arquitectura y diseño interior para viviendas y locales comerciales, con propuestas en 3D.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Remodelación" aria-label="Cotizar Remodelación"><span class="n">03</span><h3>Remodelación</h3><p>Baños, cocinas, dormitorios y home office: transformamos espacios pequeños en lugares funcionales y con estilo.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Espacios infantiles" aria-label="Cotizar Espacios infantiles"><span class="n">04</span><h3>Espacios infantiles</h3><p>Dormitorios y salas de juego personalizados que acompañan cada etapa de crecimiento.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Asesoría personalizada" aria-label="Cotizar Asesoría personalizada"><span class="n">05</span><h3>Asesoría personalizada</h3><p>Ideas concretas para mejorar tu espacio sin grandes obras. A veces no necesitas botar paredes.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span></a>
+    <div class="svc-cta"><a href="#form">Cotizar mi proyecto <svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a></div>
   </div>
 </section>
 <section class="portfolio wrap" id="proyectos">
@@ -545,7 +547,7 @@ modal.addEventListener('click',e=>{if(e.target===modal||e.target.classList.conta
 document.addEventListener('keydown',e=>{if(!modal.classList.contains('open'))return;if(e.key==='Escape')closeP();if(e.key==='ArrowRight')openP(cur+1);if(e.key==='ArrowLeft')openP(cur-1)});
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('.svc[data-svc]').forEach(a=>a.addEventListener('click',ev=>{const mob=matchMedia('(max-width:900px)').matches;if(mob){ev.preventDefault();if(!ev.target.closest('.cta')){const o=a.classList.contains('open');document.querySelectorAll('.svc.open').forEach(x=>x.classList.remove('open'));if(!o)a.classList.add('open');return}setTimeout(()=>document.getElementById('form').scrollIntoView({behavior:'smooth',block:'start'}),0)}const s=a.dataset.svc;document.getElementById('f3').value=s;const t=document.getElementById('f4');if(!t.value.trim()||/^Hola, me interesa el servicio de [^.]*\. $/.test(t.value))t.value=`Hola, me interesa el servicio de ${s.toLowerCase()}. `;const f=document.getElementById('f3');f.classList.remove('flash');void f.offsetWidth;f.classList.add('flash');document.getElementById('waFloat').href=WA(`Hola Aura, vi su web y me interesa el servicio de ${s.toLowerCase()}.`);if(!mob)setTimeout(()=>t.focus({preventScroll:true}),800);}));
+document.querySelectorAll('.svc[data-svc]').forEach(a=>a.addEventListener('click',ev=>{const mob=matchMedia('(max-width:900px)').matches;if(mob){ev.preventDefault();const o=a.classList.contains('open');document.querySelectorAll('.svc.open').forEach(x=>x.classList.remove('open'));if(o)return;a.classList.add('open')}const s=a.dataset.svc;document.getElementById('f3').value=s;const t=document.getElementById('f4');if(!t.value.trim()||/^Hola, me interesa el servicio de [^.]*\. $/.test(t.value))t.value=`Hola, me interesa el servicio de ${s.toLowerCase()}. `;const f=document.getElementById('f3');f.classList.remove('flash');void f.offsetWidth;f.classList.add('flash');document.getElementById('waFloat').href=WA(`Hola Aura, vi su web y me interesa el servicio de ${s.toLowerCase()}.`);if(!mob)setTimeout(()=>t.focus({preventScroll:true}),800);}));
 document.querySelectorAll('nav.top ul a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
 document.getElementById('form').addEventListener('submit',async e=>{
   e.preventDefault();
