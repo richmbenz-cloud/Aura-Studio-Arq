@@ -110,6 +110,7 @@ nav.top ul a:hover::after{width:100%}
 .svc .arr{justify-self:end;width:44px;height:44px;border:1px solid #4a4540;border-radius:50%;display:grid;place-items:center;transition:all .35s}
 @media (hover:hover){.svc:hover h3{transform:translateX(14px)}
 .svc:hover .arr{background:var(--sand);color:var(--ink);border-color:var(--sand);transform:rotate(-45deg)}}
+svg.ext{display:inline-block;vertical-align:.12em;margin-left:4px;opacity:.75}
 .svc:active .arr{background:var(--sand);color:var(--ink);border-color:var(--sand)}
 @keyframes flash{0%,60%{box-shadow:0 0 0 2px var(--gold)}100%{box-shadow:0 0 0 0 transparent}}#f3.flash{animation:flash 1.6s ease}
 .portfolio{padding-top:clamp(90px,11vw,150px);padding-bottom:clamp(90px,11vw,150px)}
@@ -124,7 +125,7 @@ nav.top ul a:hover::after{width:100%}
 .card .img{position:relative;overflow:hidden;background:#d6cfc5}
 .card .img img{width:100%;height:auto;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .card:hover .img img{transform:scale(1.05)}
-.card .img::after{content:"Ver proyecto ↗";position:absolute;right:16px;bottom:16px;background:#fff;color:var(--ink);font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:10px 14px;opacity:0;transform:translateY(8px);transition:all .4s}
+.card .img::after{content:"Ver proyecto \2197\FE0E";position:absolute;right:16px;bottom:16px;background:#fff;color:var(--ink);font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:10px 14px;opacity:0;transform:translateY(8px);transition:all .4s}
 .card:hover .img::after{opacity:1;transform:none}
 .card .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:16px}
 .card .cap h4{font-weight:400;font-size:16px;letter-spacing:.02em}
@@ -314,7 +315,7 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
 </section>
 <section class="ig" id="instagram">
   <div class="wrap ig-feature">
-    <a class="post reveal" href="https://www.instagram.com/aura.studioarq/p/DMyRivRpoId/" target="_blank" rel="noreferrer"><img src="assets/4.webp" alt="3 trucos para que tu sala se vea más amplia" loading="lazy"><span>Ver en Instagram ↗</span></a>
+    <a class="post reveal" href="https://www.instagram.com/aura.studioarq/p/DMyRivRpoId/" target="_blank" rel="noreferrer"><img src="assets/4.webp" alt="3 trucos para que tu sala se vea más amplia" loading="lazy"><span>Ver en Instagram ↗︎</span></a>
     <div>
       <div class="eyebrow">04 — Tips Aura</div>
       <h2 class="reveal">¿Tu sala se siente pequeña?</h2>
@@ -335,10 +336,10 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
       <div class="eyebrow">05 — Contacto</div>
       <h2 class="reveal">¿Quieres que<br>tu proyecto<br>hable por ti?</h2>
       <div class="info">
-        <div><small>WhatsApp</small><a href="https://wa.me/51942896451?text=Hola%20Aura%2C%20vi%20su%20web%20y%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noreferrer" data-wa>+51 942 896 451 ↗</a></div>
+        <div><small>WhatsApp</small><a href="https://wa.me/51942896451?text=Hola%20Aura%2C%20vi%20su%20web%20y%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noreferrer" data-wa>+51 942 896 451 <svg class="ext" width="10" height="10" viewBox="0 0 11 11" aria-hidden="true"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a></div>
         <div><small>Email</small><a href="mailto:contacto@aurastudioarq.com">contacto@aurastudioarq.com</a></div>
         <div><small>Estudio</small>Lima, Perú</div>
-        <div><small>Instagram</small><a href="https://www.instagram.com/aura.studioarq/" target="_blank" rel="noreferrer">@aura.studioarq ↗</a></div>
+        <div><small>Instagram</small><a href="https://www.instagram.com/aura.studioarq/" target="_blank" rel="noreferrer">@aura.studioarq <svg class="ext" width="10" height="10" viewBox="0 0 11 11" aria-hidden="true"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a></div>
       </div>
     </div>
     <form id="form" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
@@ -387,7 +388,7 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
       <p class="tagline" id="mTag"></p>
       <div id="mDesc"></div>
       <div class="chips" id="mChips"></div>
-      <div class="modal-nav"><button id="mPrev">← Anterior</button><button id="mNext">Siguiente →</button><a id="mWa" class="wa" target="_blank" rel="noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29z"/></svg> Cotizar algo similar</a><a id="mIg" target="_blank" rel="noreferrer">Ver en Instagram ↗</a></div>
+      <div class="modal-nav"><button id="mPrev">← Anterior</button><button id="mNext">Siguiente →</button><a id="mWa" class="wa" target="_blank" rel="noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29z"/></svg> Cotizar algo similar</a><a id="mIg" target="_blank" rel="noreferrer">Ver en Instagram <svg class="ext" width="10" height="10" viewBox="0 0 11 11" aria-hidden="true"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a></div>
     </div>
   </div>
 </div>
