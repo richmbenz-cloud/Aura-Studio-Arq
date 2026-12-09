@@ -79,8 +79,8 @@ nav.top ul a:hover::after{width:100%}
 @keyframes fade{to{opacity:1}}
 .btn-card{display:inline-flex;justify-content:space-between;align-items:center;gap:60px;background:#fff;color:var(--ink);padding:20px 22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:240px;transition:background .3s,color .3s;border:0;cursor:pointer;font-family:inherit}
 .btn-card svg{transition:transform .3s}
-.btn-card:hover{background:var(--ink);color:#fff}
-.btn-card:hover svg{transform:translate(3px,-3px)}
+@media (hover:hover){.btn-card:hover{background:var(--ink);color:#fff}
+.btn-card:hover svg{transform:translate(3px,-3px)}}
 .scroll-btn{position:absolute;z-index:5;left:var(--pad);bottom:34px;width:38px;height:38px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;animation:bob 2.4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(6px)}}
 .hero-meta{position:absolute;z-index:5;right:var(--pad);bottom:40px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
@@ -252,7 +252,7 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
   .svc{row-gap:14px}
   .svc .n{grid-row:1;grid-column:1}.svc h3{grid-row:1;grid-column:2}.svc .arr{grid-row:1;grid-column:3}
   .svc.open p{display:block;grid-row:2;grid-column:2/-1}
-  .svc.open .cta{display:inline-block;grid-row:3;grid-column:2/-1;justify-self:start;border:1px solid var(--sand);color:var(--sand);padding:12px 16px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
+  .svc.open .cta{display:inline-block;grid-row:3;grid-column:2/-1;justify-self:start;color:var(--sand);font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:6px 0;border-bottom:1px solid #6a645c}
   .svc.open .arr{transform:rotate(90deg);background:var(--sand);color:var(--ink);border-color:var(--sand)}
   .contact form{scroll-margin-top:84px}
   .pf-grid{columns:1}
@@ -329,11 +329,11 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
       <div><div class="eyebrow">02 — Servicios</div><h2 class="h2 reveal">Lo que hacemos</h2></div>
       <p class="reveal">Del diseño a la instalación: te ayudamos a hacer realidad tu espacio, sea un hogar, un local o una sola habitación. Elige un servicio para cotizarlo.</p>
     </div>
-    <a class="svc reveal" href="#contacto" data-svc="Diseño interior" aria-label="Cotizar Diseño interior"><span class="n">01</span><h3>Diseño interior</h3><p>Ambientes con identidad: paleta de color, mobiliario a medida, iluminación y vegetación integrados al espacio.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar este servicio →</span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Arquitectura" aria-label="Cotizar Arquitectura"><span class="n">02</span><h3>Arquitectura</h3><p>Diseño de arquitectura y diseño interior para viviendas y locales comerciales, con propuestas en 3D.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar este servicio →</span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Remodelación" aria-label="Cotizar Remodelación"><span class="n">03</span><h3>Remodelación</h3><p>Baños, cocinas, dormitorios y home office: transformamos espacios pequeños en lugares funcionales y con estilo.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar este servicio →</span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Espacios infantiles" aria-label="Cotizar Espacios infantiles"><span class="n">04</span><h3>Espacios infantiles</h3><p>Dormitorios y salas de juego personalizados que acompañan cada etapa de crecimiento.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar este servicio →</span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Asesoría personalizada" aria-label="Cotizar Asesoría personalizada"><span class="n">05</span><h3>Asesoría personalizada</h3><p>Ideas concretas para mejorar tu espacio sin grandes obras. A veces no necesitas botar paredes.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar este servicio →</span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Diseño interior" aria-label="Cotizar Diseño interior"><span class="n">01</span><h3>Diseño interior</h3><p>Ambientes con identidad: paleta de color, mobiliario a medida, iluminación y vegetación integrados al espacio.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar →</span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Arquitectura" aria-label="Cotizar Arquitectura"><span class="n">02</span><h3>Arquitectura</h3><p>Diseño de arquitectura y diseño interior para viviendas y locales comerciales, con propuestas en 3D.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar →</span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Remodelación" aria-label="Cotizar Remodelación"><span class="n">03</span><h3>Remodelación</h3><p>Baños, cocinas, dormitorios y home office: transformamos espacios pequeños en lugares funcionales y con estilo.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar →</span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Espacios infantiles" aria-label="Cotizar Espacios infantiles"><span class="n">04</span><h3>Espacios infantiles</h3><p>Dormitorios y salas de juego personalizados que acompañan cada etapa de crecimiento.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar →</span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Asesoría personalizada" aria-label="Cotizar Asesoría personalizada"><span class="n">05</span><h3>Asesoría personalizada</h3><p>Ideas concretas para mejorar tu espacio sin grandes obras. A veces no necesitas botar paredes.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span><span class="cta">Cotizar →</span></a>
   </div>
 </section>
 <section class="portfolio wrap" id="proyectos">
