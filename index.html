@@ -172,6 +172,9 @@ body.modal-open .wa-float{display:none}
 .ig-feature h2{font-weight:300;font-size:clamp(34px,4.4vw,64px);line-height:1;margin:22px 0 18px}
 .ig-feature ol{list-style:none;counter-reset:t;margin:22px 0 30px;border-top:1px solid #cfc6b9;max-width:460px}
 .ig-feature li{counter-increment:t;display:flex;gap:18px;align-items:baseline;padding:14px 0;border-bottom:1px solid #cfc6b9;font-size:16px}
+.ig-feature li b{display:block;font-weight:400}
+.ig-feature li small{display:block;font-size:13.5px;line-height:1.6;color:#6a645c;margin-top:4px}
+.ig-feature .post img{aspect-ratio:1/1;object-fit:cover;object-position:40% center}
 .ig-feature li::before{content:"0" counter(t);font-size:12px;letter-spacing:.14em;color:var(--muted)}
 .tag3d{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -226,6 +229,8 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
   .svc p{display:none}
   .pf-grid{columns:1}
   .ig-feature{grid-template-columns:1fr}
+  .ig-feature .post{order:2;max-width:none}
+  .ig-feature .post img{aspect-ratio:4/3}
   .stats{grid-template-columns:1fr}
   .stat{padding-left:0;border-right:0;border-bottom:1px solid #d9d3ca;padding-bottom:20px}
   .info{grid-template-columns:1fr;gap:22px}
@@ -315,15 +320,15 @@ footer{background:var(--ink);color:#a39b91;font-size:12px;letter-spacing:.14em;t
 </section>
 <section class="ig" id="instagram">
   <div class="wrap ig-feature">
-    <a class="post reveal" href="https://www.instagram.com/aura.studioarq/p/DMyRivRpoId/" target="_blank" rel="noreferrer"><img src="assets/4.webp" alt="3 trucos para que tu sala se vea más amplia" loading="lazy"><span>Ver en Instagram ↗︎</span></a>
+    <a class="post reveal" href="https://www.instagram.com/aura.studioarq/p/DMyRivRpoId/" target="_blank" rel="noreferrer"><img src="renders/sala-comedor-1-m.webp" alt="Sala comedor luminosa con colores claros — diseño de Aura Studio Arq" loading="lazy"><span>Ver tip en Instagram <svg class="ext" width="10" height="10" viewBox="0 0 11 11" aria-hidden="true"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></span></a>
     <div>
       <div class="eyebrow">04 — Tips Aura</div>
       <h2 class="reveal">¿Tu sala se siente pequeña?</h2>
       <p class="ig-bio">No necesitas botar paredes. Tres trucos simples pero potentes para que se vea más amplia:</p>
       <ol>
-        <li>Colores claros</li>
-        <li>Espejos bien ubicados</li>
-        <li>Muebles ligeros y funcionales</li>
+        <li><div><b>Colores claros</b><small>Paredes, cortinas y pisos en tonos claros reflejan la luz y hacen que el espacio respire.</small></div></li>
+        <li><div><b>Espejos bien ubicados</b><small>Frente o junto a una ventana duplican la luz natural y suman profundidad.</small></div></li>
+        <li><div><b>Muebles ligeros y funcionales</b><small>Patas a la vista, líneas simples y piezas multiuso dejan el piso libre.</small></div></li>
       </ol>
       <p class="ig-bio">Más tips, procesos y moodboards en nuestro Instagram.</p><br>
       <a class="ig-follow" href="https://www.instagram.com/aura.studioarq/" target="_blank" rel="noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg> Seguir a @aura.studioarq</a>
