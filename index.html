@@ -77,13 +77,13 @@ nav.top ul a:hover::after{width:100%}
 .hero-side{align-self:flex-end;margin-bottom:16vh;max-width:260px;opacity:0;animation:fade 1s .7s forwards}
 .hero-side p{font-size:14px;line-height:1.65;text-align:right;margin-bottom:34px}
 @keyframes fade{to{opacity:1}}
-.btn-card{display:inline-flex;justify-content:space-between;align-items:center;gap:60px;background:#fff;color:var(--ink);padding:20px 22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:240px;transition:background .3s,color .3s;border:0;cursor:pointer;font-family:inherit}
+.btn-card{display:inline-flex;justify-content:center;align-items:center;gap:60px;background:#fff;color:var(--ink);padding:20px 22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:240px;transition:background .3s,color .3s;border:0;cursor:pointer;font-family:inherit}
 .btn-card svg{transition:transform .3s}
 @media (hover:hover){.btn-card:hover{background:var(--ink);color:#fff}
 .btn-card:hover svg{transform:translate(3px,-3px)}}
 .scroll-btn{position:absolute;z-index:5;left:var(--pad);bottom:34px;width:38px;height:38px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;animation:bob 2.4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(6px)}}
-.hero-meta{position:absolute;z-index:5;right:var(--pad);bottom:40px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.hero-meta{position:absolute;z-index:5;left:var(--pad);bottom:40px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
 .intro{padding-top:clamp(90px,12vw,160px);padding-bottom:clamp(80px,10vw,140px)}
 .intro-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;align-items:end}
 .intro h2{font-weight:300;font-size:clamp(28px,3.4vw,50px);line-height:1.15;letter-spacing:-.01em;margin-top:28px}
@@ -109,7 +109,8 @@ nav.top ul a:hover::after{width:100%}
 .svc p{font-size:14.5px;line-height:1.7;color:#b3aa9f}
 .svc .arr{justify-self:end;width:44px;height:44px;border:1px solid #4a4540;border-radius:50%;display:grid;place-items:center;transition:all .35s}
 @media (hover:hover){.svc:hover h3{transform:translateX(14px)}
-.svc:hover .arr{background:var(--sand);color:var(--ink);border-color:var(--sand);transform:rotate(-45deg)}}
+.svc:hover .arr{background:var(--sand);color:var(--ink);border-color:var(--sand);}}
+@media (min-width:901px){.svc .arr{visibility:hidden}}
 svg.ext{display:inline-block;vertical-align:.12em;margin-left:4px;opacity:.75}
 .svc-cta{display:none}
 .svc-cta a{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--sand);color:var(--sand);padding:18px 20px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
@@ -233,6 +234,7 @@ body.at-foot .wa-float{opacity:0;pointer-events:none}
 .pf-more[hidden]{display:none!important}
 .pf-more button{width:100%;font:inherit;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:none;border:1px solid var(--ink);color:var(--ink);padding:17px 20px;cursor:pointer}
 @media (max-width:900px){
+  .hero-meta{font-size:9.5px;letter-spacing:.12em}
   nav.top ul{display:none}
   .burger{display:block}
   nav.top.open ul{display:flex;flex-direction:column;position:absolute;top:70px;right:var(--pad);background:rgba(20,17,14,.94);padding:24px 28px;gap:18px}
@@ -257,7 +259,7 @@ body.at-foot .wa-float{opacity:0;pointer-events:none}
   .svc .n{grid-row:1;grid-column:1}.svc h3{grid-row:1;grid-column:2}.svc .arr{grid-row:1;grid-column:3}
   .svc.open p{display:block;grid-row:2;grid-column:2/-1}
   .svc-cta{display:block;margin-top:30px}
-  .svc.open .arr{transform:rotate(90deg);background:var(--sand);color:var(--ink);border-color:var(--sand)}
+  .svc.open .arr{transform:rotate(45deg);background:var(--sand);color:var(--ink);border-color:var(--sand)}
   .contact form{scroll-margin-top:84px}
   .pf-grid{columns:1}
   .ig-feature{grid-template-columns:1fr}
@@ -297,13 +299,9 @@ body.at-foot .wa-float{opacity:0;pointer-events:none}
     <div class="hero-side">
       <p>Delicadeza, confort y cercanía son algunas palabras que nos caracterizan. Diseñamos espacios con alma, marca y propósito.</p>
       <a href="#proyectos" class="btn-card">Proyectos
-        <svg width="11" height="11" viewBox="0 0 11 11"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
       </a>
     </div>
   </div>
-  <a href="#estudio" class="scroll-btn" aria-label="Bajar">
-    <svg width="10" height="14" viewBox="0 0 10 14"><path d="M5 0v13M1 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
-  </a>
   <div class="hero-meta">Arquitectura · Interiores — Lima, Perú</div>
 </header>
 <section class="intro wrap" id="estudio">
@@ -333,12 +331,12 @@ body.at-foot .wa-float{opacity:0;pointer-events:none}
       <div><div class="eyebrow">02 — Servicios</div><h2 class="h2 reveal">Lo que hacemos</h2></div>
       <p class="reveal">Del diseño a la instalación: te ayudamos a hacer realidad tu espacio, sea un hogar, un local o una sola habitación. Elige un servicio para cotizarlo.</p>
     </div>
-    <a class="svc reveal" href="#contacto" data-svc="Diseño interior" aria-label="Cotizar Diseño interior"><span class="n">01</span><h3>Diseño interior</h3><p>Ambientes con identidad: paleta de color, mobiliario a medida, iluminación y vegetación integrados al espacio.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Arquitectura" aria-label="Cotizar Arquitectura"><span class="n">02</span><h3>Arquitectura</h3><p>Diseño de arquitectura y diseño interior para viviendas y locales comerciales, con propuestas en 3D.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Remodelación" aria-label="Cotizar Remodelación"><span class="n">03</span><h3>Remodelación</h3><p>Baños, cocinas, dormitorios y home office: transformamos espacios pequeños en lugares funcionales y con estilo.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Espacios infantiles" aria-label="Cotizar Espacios infantiles"><span class="n">04</span><h3>Espacios infantiles</h3><p>Dormitorios y salas de juego personalizados que acompañan cada etapa de crecimiento.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span></a>
-    <a class="svc reveal" href="#contacto" data-svc="Asesoría personalizada" aria-label="Cotizar Asesoría personalizada"><span class="n">05</span><h3>Asesoría personalizada</h3><p>Ideas concretas para mejorar tu espacio sin grandes obras. A veces no necesitas botar paredes.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M0 6h11M7 2l4 4-4 4" fill="none" stroke="currentColor"/></svg></span></a>
-    <div class="svc-cta"><a href="#form">Cotizar mi proyecto <svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a></div>
+    <a class="svc reveal" href="#contacto" data-svc="Diseño interior" aria-label="Cotizar Diseño interior"><span class="n">01</span><h3>Diseño interior</h3><p>Ambientes con identidad: paleta de color, mobiliario a medida, iluminación y vegetación integrados al espacio.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0v12M0 6h12" fill="none" stroke="currentColor"/></svg></span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Arquitectura" aria-label="Cotizar Arquitectura"><span class="n">02</span><h3>Arquitectura</h3><p>Diseño de arquitectura y diseño interior para viviendas y locales comerciales, con propuestas en 3D.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0v12M0 6h12" fill="none" stroke="currentColor"/></svg></span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Remodelación" aria-label="Cotizar Remodelación"><span class="n">03</span><h3>Remodelación</h3><p>Baños, cocinas, dormitorios y home office: transformamos espacios pequeños en lugares funcionales y con estilo.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0v12M0 6h12" fill="none" stroke="currentColor"/></svg></span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Espacios infantiles" aria-label="Cotizar Espacios infantiles"><span class="n">04</span><h3>Espacios infantiles</h3><p>Dormitorios y salas de juego personalizados que acompañan cada etapa de crecimiento.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0v12M0 6h12" fill="none" stroke="currentColor"/></svg></span></a>
+    <a class="svc reveal" href="#contacto" data-svc="Asesoría personalizada" aria-label="Cotizar Asesoría personalizada"><span class="n">05</span><h3>Asesoría personalizada</h3><p>Ideas concretas para mejorar tu espacio sin grandes obras. A veces no necesitas botar paredes.</p><span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0v12M0 6h12" fill="none" stroke="currentColor"/></svg></span></a>
+    <div class="svc-cta"><a href="#form">Cotizar mi proyecto</a></div>
   </div>
 </section>
 <section class="portfolio wrap" id="proyectos">
@@ -380,7 +378,7 @@ body.at-foot .wa-float{opacity:0;pointer-events:none}
       <p class="c-lead">Cuéntanos sobre tu espacio y te respondemos pronto.</p>
       <div class="info">
         <a href="mailto:contacto@aurastudioarq.com">contacto@aurastudioarq.com</a>
-        <a href="https://www.instagram.com/aura.studioarq/" target="_blank" rel="noreferrer">@aura.studioarq <svg class="ext" width="10" height="10" viewBox="0 0 11 11" aria-hidden="true"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a>
+        <a href="https://www.instagram.com/aura.studioarq/" target="_blank" rel="noreferrer">@aura.studioarq</a>
       </div>
     </div>
     <form id="form" name="contacto" method="POST" action="https://api.web3forms.com/submit" novalidate>
@@ -397,7 +395,6 @@ body.at-foot .wa-float{opacity:0;pointer-events:none}
       </div>
       <div class="field"><textarea id="f4" name="mensaje" placeholder=" "></textarea><label for="f4">Cuéntanos sobre tu espacio</label></div>
       <button class="btn-card" type="submit">Conversemos
-        <svg width="11" height="11" viewBox="0 0 11 11"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
       </button>
       <div class="sent" id="sent"></div>
     </form>
@@ -421,7 +418,7 @@ body.at-foot .wa-float{opacity:0;pointer-events:none}
       <p class="tagline" id="mTag"></p>
       <div id="mDesc"></div>
       <div class="chips" id="mChips"></div>
-      <div class="modal-nav"><button id="mPrev">← Anterior</button><button id="mNext">Siguiente →</button><a id="mWa" class="wa" target="_blank" rel="noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29z"/></svg> Cotizar algo similar</a><a id="mIg" target="_blank" rel="noreferrer">Ver en Instagram <svg class="ext" width="10" height="10" viewBox="0 0 11 11" aria-hidden="true"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a></div>
+      <div class="modal-nav"><button id="mPrev">← Anterior</button><button id="mNext">Siguiente →</button><a id="mWa" class="wa" target="_blank" rel="noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29z"/></svg> Cotizar algo similar</a><a id="mIg" target="_blank" rel="noreferrer">Ver en Instagram</a></div>
     </div>
   </div>
 </div>
