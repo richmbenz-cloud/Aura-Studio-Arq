@@ -203,6 +203,10 @@ body.modal-open .wa-float{display:none}
 .c-wa small{font-size:13px;letter-spacing:.04em;text-transform:none;opacity:.9}
 .info{margin-top:40px;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:14px;line-height:1.8;color:#e4dccf}
 .contact form{align-content:end}
+#f3{position:absolute;opacity:0;pointer-events:none;height:0;padding:0;border:0}
+.svc-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 8px}
+.svc-chips button{font:inherit;font-size:12px;letter-spacing:.06em;background:none;border:1px solid rgba(255,255,255,.28);color:#e4dccf;padding:9px 14px;border-radius:40px;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.svc-chips button.on{background:#fff;color:var(--ink);border-color:#fff}
 .form-head{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#e4dccf;padding-bottom:6px}
 .field.sel label.top{position:static;display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#bdb3a6;margin-bottom:2px}
 .field select{-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23cfc6ba'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 2px center;padding-right:20px}
@@ -380,7 +384,6 @@ body.at-foot .wa-float{opacity:0;pointer-events:none}
       <div class="info">
         <a href="mailto:contacto@aurastudioarq.com">contacto@aurastudioarq.com</a>
         <a href="https://www.instagram.com/aura.studioarq/" target="_blank" rel="noreferrer">@aura.studioarq <svg class="ext" width="10" height="10" viewBox="0 0 11 11" aria-hidden="true"><path d="M1 10L10 1M3 1h7v7" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></a>
-        <span>Lima, Perú</span>
       </div>
     </div>
     <form id="form" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
@@ -392,6 +395,7 @@ body.at-foot .wa-float{opacity:0;pointer-events:none}
         <select id="f3" name="servicio">
           <option>Diseño interior</option><option>Arquitectura</option><option>Remodelación</option><option>Espacios infantiles</option><option>Asesoría personalizada</option>
         </select>
+        <div class="svc-chips" id="svcChips" role="group" aria-label="Servicio que te interesa"></div>
       </div>
       <div class="field"><textarea id="f4" name="mensaje" placeholder=" "></textarea><label for="f4">Cuéntanos sobre tu espacio</label></div>
       <button class="btn-card" type="submit">Conversemos
@@ -549,8 +553,13 @@ modal.addEventListener('click',e=>{if(e.target===modal||e.target.classList.conta
 document.addEventListener('keydown',e=>{if(!modal.classList.contains('open'))return;if(e.key==='Escape')closeP();if(e.key==='ArrowRight')openP(cur+1);if(e.key==='ArrowLeft')openP(cur-1)});
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('.svc[data-svc]').forEach(a=>a.addEventListener('click',ev=>{const mob=matchMedia('(max-width:900px)').matches;if(mob){ev.preventDefault();const o=a.classList.contains('open');document.querySelectorAll('.svc.open').forEach(x=>x.classList.remove('open'));if(o)return;a.classList.add('open')}const s=a.dataset.svc;document.getElementById('f3').value=s;const t=document.getElementById('f4');if(!t.value.trim()||/^Hola, me interesa el servicio de [^.]*\. $/.test(t.value))t.value=`Hola, me interesa el servicio de ${s.toLowerCase()}. `;const f=document.getElementById('f3');f.classList.remove('flash');void f.offsetWidth;f.classList.add('flash');document.getElementById('waFloat').href=WA(`Hola Aura, vi su web y me interesa el servicio de ${s.toLowerCase()}.`);if(!mob)setTimeout(()=>t.focus({preventScroll:true}),800);}));
+document.querySelectorAll('.svc[data-svc]').forEach(a=>a.addEventListener('click',ev=>{const mob=matchMedia('(max-width:900px)').matches;if(mob){ev.preventDefault();const o=a.classList.contains('open');document.querySelectorAll('.svc.open').forEach(x=>x.classList.remove('open'));if(o)return;a.classList.add('open')}const s=a.dataset.svc;document.getElementById('f3').value=s;syncChips();const t=document.getElementById('f4');if(!t.value.trim()||/^Hola, me interesa el servicio de [^.]*\. $/.test(t.value))t.value=`Hola, me interesa el servicio de ${s.toLowerCase()}. `;const f=document.getElementById('f3');f.classList.remove('flash');void f.offsetWidth;f.classList.add('flash');document.getElementById('waFloat').href=WA(`Hola Aura, vi su web y me interesa el servicio de ${s.toLowerCase()}.`);if(!mob)setTimeout(()=>t.focus({preventScroll:true}),800);}));
 document.querySelectorAll('nav.top ul a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+const f3=document.getElementById('f3'),chips=document.getElementById('svcChips');
+chips.innerHTML=[...f3.options].map(o=>`<button type="button" data-v="${o.value}">${o.textContent}</button>`).join('');
+function syncChips(){chips.querySelectorAll('button').forEach(b=>{const on=b.dataset.v===f3.value;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;f3.value=b.dataset.v;syncChips()});
+document.getElementById('form').addEventListener('reset',()=>setTimeout(syncChips,0));syncChips();
 document.getElementById('form').addEventListener('submit',async e=>{
   e.preventDefault();
   const form=e.target,btn=form.querySelector('button[type=submit]'),out=document.getElementById('sent');
